@@ -1,0 +1,5 @@
+En la capacitación #5 se profundizó en los temas vistos en las capacitaciones anteriores, se explicó el modelo matemático pinhole para la descripción de cámaras, luego como calcular la distancia al pato detectado en la capacitación anterior a partir de este modelo, y por último se detalló como calibrar la cámara del Duckiebot para eliminar las la distorsiones inherentes de la cámara.
+
+Logramos como grupo modificar el script de detección para calcular la distancia al pato, además de agregar más colores para la detección. No nos enfrentamos con muchos problemas al crear las modificaciones, ya que era similar al trabajo hecho anteriormente. Al momento de calibrar también no hubo mayores dificultades, sin embargo, sin importar lo que hiciéramos siempre había un poco de distorsión en la imagen corregida.
+
+Creo que el mayor aprendizaje del desafío fue aprender a calibrar una cámara algo que me imagino que es extremadamente útil al momento de extraer información fidedigna en cualquier campo.
